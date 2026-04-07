@@ -1,0 +1,3 @@
+class BookingError < StandardError
+end
+
