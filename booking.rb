@@ -17,3 +17,4 @@ class Booking
   end
 end
 
+#BOOKINGS

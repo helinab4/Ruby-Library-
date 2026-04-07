@@ -21,3 +21,4 @@ class Resource
   end
 end
 
+#RESOURCE
